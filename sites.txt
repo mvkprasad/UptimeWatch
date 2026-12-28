@@ -1,0 +1,6 @@
+https://www.google.com
+https://www.microsoft.com
+https://www.github.com
+https://www.python.org
+https://www.wikipedia.org
+https://fake-website-12345.invalid
